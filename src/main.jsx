@@ -6,10 +6,12 @@ import "./index.css";
 import { AnimalMap } from "./AnimalMap.jsx";
 import RequestTracker from "./RequestTracker.jsx";
 import Person from "./Person.jsx";
+import Clock from "./Clock.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <App />
+    <Clock />
     <RequestTracker />
     <Greeting />
     <GreetingWithProps name="John" />
